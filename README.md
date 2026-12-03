@@ -405,6 +405,7 @@ This is my LeetCode DSA Repo
 | [0350-intersection-of-two-arrays-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0383-ransom-note](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0398-random-pick-index](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0398-random-pick-index/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
@@ -488,6 +489,7 @@ This is my LeetCode DSA Repo
 | [0263-ugly-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0263-ugly-number/) | Easy |
 | [0264-ugly-number-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0264-ugly-number-ii/) | Medium |
 | [0396-rotate-function](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0396-rotate-function/) | Medium |
+| [0398-random-pick-index](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0398-random-pick-index/) | Medium |
 | [0441-arranging-coins](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0441-arranging-coins/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0528-random-pick-with-weight/) | Medium |
@@ -898,5 +900,10 @@ This is my LeetCode DSA Repo
 ## Randomized
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0398-random-pick-index](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0398-random-pick-index/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0528-random-pick-with-weight/) | Medium |
+## Reservoir Sampling
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0398-random-pick-index](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0398-random-pick-index/) | Medium |
 <!---LeetCode Topics End-->
