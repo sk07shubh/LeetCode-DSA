@@ -9,7 +9,7 @@ class Solution{
         List<Integer> keys=new ArrayList<>(map.keySet());
         keys.sort((a,b)->Integer.compare(Math.abs(a),Math.abs(b)));
 
-        for(int num:keys){
+        for(int num : keys){
             if(map.get(num) == 0)continue;
 
             int count=map.get(num);
