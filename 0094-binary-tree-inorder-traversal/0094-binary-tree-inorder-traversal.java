@@ -18,9 +18,9 @@ class Solution {
     private void traverse(TreeNode root){
         if(root == null) return ;
 
-        inorderTraversal(root.left);
+        traverse(root.left);
         ans.add(root.val);
-        inorderTraversal(root.right);
+        traverse(root.right);
     }
     public List<Integer> inorderTraversal(TreeNode root) {
         traverse(root);
