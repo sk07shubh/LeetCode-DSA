@@ -13,31 +13,12 @@
  *     }
  * }
  */
-class Solution {
-    private boolean check(TreeNode p , TreeNode q){
-        if(p == null && q == null){
-            return true;
-        }else if(p == null && q != null){
-            return false;
-        }else if(q == null && p != null){
-            return false;
-        }
-        
+class Solution{
+    public boolean isSameTree(TreeNode p,TreeNode q){
+        if(p == null && q == null) return true;
+        if(p == null || q == null) return false;
         if(p.val != q.val) return false;
 
-        return check(p.left,q.left) && check(p.right ,q.right);
-        
-    }
-    public boolean isSameTree(TreeNode p, TreeNode q) {
-        if(p == null && q == null){
-            return true;
-        }else if(p == null && q != null){
-            return false;
-        }else if(q == null && p != null){
-            return false;
-        }
-        if(p.val != q.val) return false;
-
-        return check(p,q);
+        return isSameTree(p.left,q.left) && isSameTree(p.right,q.right);
     }
 }
