@@ -562,6 +562,7 @@ This is my LeetCode DSA Repo
 | [0112-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0199-binary-tree-right-side-view](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
 | [0226-invert-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0257-binary-tree-paths/) | Easy |
@@ -582,6 +583,7 @@ This is my LeetCode DSA Repo
 | [0104-maximum-depth-of-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0112-path-sum) |
+| [0199-binary-tree-right-side-view](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
 | [0226-invert-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0226-invert-binary-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
@@ -960,6 +962,7 @@ This is my LeetCode DSA Repo
 | [0112-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0199-binary-tree-right-side-view](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0257-binary-tree-paths/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0543-diameter-of-binary-tree) |
@@ -981,6 +984,7 @@ This is my LeetCode DSA Repo
 | [0112-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0199-binary-tree-right-side-view](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0257-binary-tree-paths/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0543-diameter-of-binary-tree) |
