@@ -576,6 +576,7 @@ This is my LeetCode DSA Repo
 | [0637-average-of-levels-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1306-jump-game-iii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
 ## Breadth-First Search
@@ -595,6 +596,7 @@ This is my LeetCode DSA Repo
 | [0637-average-of-levels-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1306-jump-game-iii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -981,6 +983,7 @@ This is my LeetCode DSA Repo
 | [0572-subtree-of-another-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1007,6 +1010,7 @@ This is my LeetCode DSA Repo
 | [0572-subtree-of-another-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
