@@ -563,6 +563,7 @@ This is my LeetCode DSA Repo
 | [0112-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0113-path-sum-ii/) | Medium |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
+| [0129-sum-root-to-leaf-numbers](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0199-binary-tree-right-side-view/) | Medium |
@@ -969,6 +970,7 @@ This is my LeetCode DSA Repo
 | [0112-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0113-path-sum-ii/) | Medium |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
+| [0129-sum-root-to-leaf-numbers](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0199-binary-tree-right-side-view/) | Medium |
@@ -994,6 +996,7 @@ This is my LeetCode DSA Repo
 | [0112-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0113-path-sum-ii/) | Medium |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
+| [0129-sum-root-to-leaf-numbers](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0199-binary-tree-right-side-view/) | Medium |
