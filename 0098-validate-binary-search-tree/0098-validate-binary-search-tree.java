@@ -20,11 +20,11 @@ class Solution {
     }
 
     private boolean validate(TreeNode node, long low, long high) {
-        if (node == null) {
+        if(node == null){
             return true;
         }
 
-        if (node.val <= low || node.val >= high) {
+        if(node.val <= low || node.val >= high){
             return false;
         }
 
