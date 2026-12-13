@@ -582,6 +582,7 @@ This is my LeetCode DSA Repo
 | [0637-average-of-levels-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0669-trim-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0669-trim-a-binary-search-tree/) | Medium |
 | [0814-binary-tree-pruning](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0814-binary-tree-pruning/) | Medium |
+| [0897-increasing-order-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1110-delete-nodes-and-return-forest](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1110-delete-nodes-and-return-forest/) | Medium |
 | [1306-jump-game-iii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
@@ -839,6 +840,7 @@ This is my LeetCode DSA Repo
 | [0145-binary-tree-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0844-backspace-string-compare](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0844-backspace-string-compare/) | Easy |
+| [0897-increasing-order-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [0946-validate-stack-sequences](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0946-validate-stack-sequences/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2751-robot-collisions](https://github.com/sk07shubh/LeetCode-DSA/tree/main/2751-robot-collisions/) | Hard |
@@ -1001,6 +1003,7 @@ This is my LeetCode DSA Repo
 | [0700-search-in-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0814-binary-tree-pruning](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0814-binary-tree-pruning/) | Medium |
+| [0897-increasing-order-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1110-delete-nodes-and-return-forest](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1110-delete-nodes-and-return-forest/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -1037,6 +1040,7 @@ This is my LeetCode DSA Repo
 | [0700-search-in-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0814-binary-tree-pruning](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0814-binary-tree-pruning/) | Medium |
+| [0897-increasing-order-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1110-delete-nodes-and-return-forest](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1110-delete-nodes-and-return-forest/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -1060,6 +1064,7 @@ This is my LeetCode DSA Repo
 | [0669-trim-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0669-trim-a-binary-search-tree/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
+| [0897-increasing-order-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0897-increasing-order-search-tree/) | Easy |
 ## Binary Lifting
 | Problem Name | Difficulty |
 | ------- | ------- |
