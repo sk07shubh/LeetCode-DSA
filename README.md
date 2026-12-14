@@ -79,6 +79,7 @@ This is my LeetCode DSA Repo
 | [0874-walking-robot-simulation](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0874-walking-robot-simulation/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0881-boats-to-save-people](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0881-boats-to-save-people/) | Medium |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0912-sort-an-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0912-sort-an-array/) | Medium |
@@ -251,6 +252,7 @@ This is my LeetCode DSA Repo
 | [0215-kth-largest-element-in-an-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0654-maximum-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0654-maximum-binary-tree/) | Medium |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
 | [0912-sort-an-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0912-sort-an-array/) | Medium |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/sk07shubh/LeetCode-DSA/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/3655-xor-after-range-multiplication-queries-ii/) | Hard |
@@ -433,6 +435,7 @@ This is my LeetCode DSA Repo
 | [0763-partition-labels](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0763-partition-labels/) | Medium |
 | [0771-jewels-and-stones](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0771-jewels-and-stones/) | Easy |
 | [0874-walking-robot-simulation](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0874-walking-robot-simulation/) | Medium |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0923-3sum-with-multiplicity](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -1025,6 +1028,7 @@ This is my LeetCode DSA Repo
 | [0700-search-in-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0814-binary-tree-pruning](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0814-binary-tree-pruning/) | Medium |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
 | [0897-increasing-order-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [0979-distribute-coins-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
 | [0993-cousins-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0993-cousins-in-binary-tree/) | Easy |
@@ -1069,6 +1073,7 @@ This is my LeetCode DSA Repo
 | [0700-search-in-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0814-binary-tree-pruning](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0814-binary-tree-pruning/) | Medium |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
 | [0897-increasing-order-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [0979-distribute-coins-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
 | [0993-cousins-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0993-cousins-in-binary-tree/) | Easy |
