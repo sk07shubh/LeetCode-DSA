@@ -13,30 +13,28 @@
  *     }
  * }
  */
-class Solution{
-    int idx = 0;
-    HashMap<Integer,Integer> map = new HashMap<>();
+class Solution {
+    int pre = 0;
+    int in = 0;
 
-    private TreeNode create(int low,int high,int[] preorder){
-        if(low > high) return null;
+    private TreeNode create(int[] preorder,int[] inorder,long bound){
+        if(pre == preorder.length) return null;
 
-        TreeNode root = new TreeNode(preorder[idx]);
-        idx++;
+        if(inorder[in] == bound){
+            in++;
+            return null;
+        }
 
-        int mid = map.get(root.val);
+        TreeNode root = new TreeNode(preorder[pre]);
+        pre++;
 
-        root.left = create(low, mid-1, preorder);
-        root.right = create(mid+1, high, preorder);
+        root.left = create(preorder,inorder,root.val);
+        root.right = create(preorder,inorder,bound);
 
         return root;
     }
 
-    public TreeNode buildTree(int[] preorder,int[] inorder){
-        int n = inorder.length;
-        for(int i = 0;i < n;i++){
-            map.put(inorder[i],i);
-        }
-
-        return create(0,n-1,preorder);
+    public TreeNode buildTree(int[] preorder,int[] inorder) {
+        return create(preorder,inorder,Long.MAX_VALUE);
     }
 }
