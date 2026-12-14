@@ -13,31 +13,28 @@
  *     }
  * }
  */
-class Solution{
-    int index = 0;
-    HashMap<Integer,Integer> map = new HashMap<>();
+class Solution {
+    int pre = 0;
+    int post = 0;
 
-    private TreeNode create(int low,int high,int[] preorder){
-        if(low > high) return null;
+    private TreeNode create(int[] preorder,int[] postorder){
+        TreeNode root = new TreeNode(preorder[pre]);
+        pre++;
 
-        TreeNode root = new TreeNode(preorder[index]);
-        index++;
+        if(root.val != postorder[post]){
+            root.left = create(preorder,postorder);
+        }
 
-        if(low == high) return root;
+        if(root.val != postorder[post]){
+            root.right = create(preorder,postorder);
+        }
 
-        int mid = map.get(preorder[index]);
-
-        root.left = create(low,mid,preorder);
-        root.right = create(mid+1,high-1,preorder);
+        post++;
 
         return root;
     }
 
-    public TreeNode constructFromPrePost(int[] preorder,int[] postorder){
-        for(int i = 0;i < postorder.length;i++){
-            map.put(postorder[i],i);
-        }
-
-        return create(0,postorder.length-1,preorder);
+    public TreeNode constructFromPrePost(int[] preorder,int[] postorder) {
+        return create(preorder,postorder);
     }
 }
