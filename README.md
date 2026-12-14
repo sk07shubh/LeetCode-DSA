@@ -95,6 +95,7 @@ This is my LeetCode DSA Repo
 | [0992-subarrays-with-k-different-integers](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1002-find-common-characters](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1002-find-common-characters/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1095-find-in-mountain-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1095-find-in-mountain-array/) | Hard |
@@ -866,6 +867,7 @@ This is my LeetCode DSA Repo
 | [0844-backspace-string-compare](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [0946-validate-stack-sequences](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0946-validate-stack-sequences/) | Medium |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2751-robot-collisions](https://github.com/sk07shubh/LeetCode-DSA/tree/main/2751-robot-collisions/) | Hard |
 ## Simulation
@@ -956,6 +958,7 @@ This is my LeetCode DSA Repo
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0654-maximum-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0654-maximum-binary-tree/) | Medium |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1038,6 +1041,7 @@ This is my LeetCode DSA Repo
 | [0897-increasing-order-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [0979-distribute-coins-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
 | [0993-cousins-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0993-cousins-in-binary-tree/) | Easy |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1110-delete-nodes-and-return-forest](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1110-delete-nodes-and-return-forest/) | Medium |
 | [1382-balance-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
@@ -1085,6 +1089,7 @@ This is my LeetCode DSA Repo
 | [0897-increasing-order-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [0979-distribute-coins-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
 | [0993-cousins-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0993-cousins-in-binary-tree/) | Easy |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1110-delete-nodes-and-return-forest](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1110-delete-nodes-and-return-forest/) | Medium |
 | [1382-balance-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
@@ -1111,6 +1116,7 @@ This is my LeetCode DSA Repo
 | [0700-search-in-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0897-increasing-order-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0897-increasing-order-search-tree/) | Easy |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1382-balance-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Binary Lifting
 | Problem Name | Difficulty |
