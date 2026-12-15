@@ -747,6 +747,7 @@ This is my LeetCode DSA Repo
 | [0383-ransom-note](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0392-is-subsequence/) | Easy |
+| [0394-decode-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0394-decode-string/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0451-sort-characters-by-frequency/) | Medium |
@@ -883,6 +884,7 @@ This is my LeetCode DSA Repo
 | [0155-min-stack](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0155-min-stack/) | Medium |
 | [0227-basic-calculator-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0394-decode-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0394-decode-string/) | Medium |
 | [0654-maximum-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0654-maximum-binary-tree/) | Medium |
 | [0682-baseball-game](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0844-backspace-string-compare/) | Easy |
@@ -927,6 +929,7 @@ This is my LeetCode DSA Repo
 | [0203-remove-linked-list-elements](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0394-decode-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0394-decode-string/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
