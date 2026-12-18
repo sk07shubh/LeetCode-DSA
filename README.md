@@ -110,6 +110,7 @@ This is my LeetCode DSA Repo
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 | [1020-number-of-enclaves](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
+| [1030-matrix-cells-in-distance-order](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
 | [1034-coloring-a-border](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1034-coloring-a-border/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1095-find-in-mountain-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1095-find-in-mountain-array/) | Hard |
@@ -360,6 +361,7 @@ This is my LeetCode DSA Repo
 | [0923-3sum-with-multiplicity](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [0954-array-of-doubled-pairs](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0954-array-of-doubled-pairs/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1030-matrix-cells-in-distance-order](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -544,6 +546,7 @@ This is my LeetCode DSA Repo
 | [0633-sum-of-square-numbers](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0788-rotated-digits](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0788-rotated-digits/) | Medium |
 | [0878-nth-magical-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0878-nth-magical-number/) | Hard |
+| [1030-matrix-cells-in-distance-order](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -711,6 +714,7 @@ This is my LeetCode DSA Repo
 | [0695-max-area-of-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0733-flood-fill/) | Easy |
 | [1020-number-of-enclaves](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
+| [1030-matrix-cells-in-distance-order](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
 | [1034-coloring-a-border](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1034-coloring-a-border/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1260-shift-2d-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1260-shift-2d-grid/) | Easy |
@@ -993,6 +997,7 @@ This is my LeetCode DSA Repo
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1030-matrix-cells-in-distance-order](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/sk07shubh/LeetCode-DSA/tree/main/3464-maximize-the-distance-between-points-on-a-square/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
