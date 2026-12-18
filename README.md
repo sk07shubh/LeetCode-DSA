@@ -39,6 +39,7 @@ This is my LeetCode DSA Repo
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0130-surrounded-regions](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0130-surrounded-regions/) | Medium |
 | [0136-single-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0136-single-number/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -608,6 +609,7 @@ This is my LeetCode DSA Repo
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0129-sum-root-to-leaf-numbers](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
+| [0130-surrounded-regions](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0130-surrounded-regions/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0199-binary-tree-right-side-view/) | Medium |
@@ -655,6 +657,7 @@ This is my LeetCode DSA Repo
 | [0111-minimum-depth-of-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
+| [0130-surrounded-regions](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0130-surrounded-regions/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
 | [0226-invert-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0226-invert-binary-tree/) | Easy |
@@ -677,6 +680,7 @@ This is my LeetCode DSA Repo
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0130-surrounded-regions](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
 | [0695-max-area-of-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [1020-number-of-enclaves](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
@@ -694,6 +698,7 @@ This is my LeetCode DSA Repo
 | [0073-set-matrix-zeroes](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0085-maximal-rectangle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
+| [0130-surrounded-regions](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
