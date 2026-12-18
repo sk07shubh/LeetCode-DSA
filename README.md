@@ -113,6 +113,7 @@ This is my LeetCode DSA Repo
 | [1030-matrix-cells-in-distance-order](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
 | [1034-coloring-a-border](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1034-coloring-a-border/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1052-grumpy-bookstore-owner/) | Medium |
+| [1091-shortest-path-in-binary-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1095-find-in-mountain-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1095-find-in-mountain-array/) | Hard |
 | [1110-delete-nodes-and-return-forest](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1110-delete-nodes-and-return-forest/) | Medium |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
@@ -676,6 +677,7 @@ This is my LeetCode DSA Repo
 | [0993-cousins-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1020-number-of-enclaves](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1034-coloring-a-border](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1034-coloring-a-border/) | Medium |
+| [1091-shortest-path-in-binary-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1306-jump-game-iii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
@@ -716,6 +718,7 @@ This is my LeetCode DSA Repo
 | [1020-number-of-enclaves](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1030-matrix-cells-in-distance-order](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
 | [1034-coloring-a-border](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1034-coloring-a-border/) | Medium |
+| [1091-shortest-path-in-binary-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1260-shift-2d-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1260-shift-2d-grid/) | Easy |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
