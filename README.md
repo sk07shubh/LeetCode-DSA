@@ -656,6 +656,7 @@ This is my LeetCode DSA Repo
 | [1110-delete-nodes-and-return-forest](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1110-delete-nodes-and-return-forest/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1306-jump-game-iii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1382-balance-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -698,6 +699,7 @@ This is my LeetCode DSA Repo
 | [1162-as-far-from-land-as-possible](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1162-as-far-from-land-as-possible) |
 | [1254-number-of-closed-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1306-jump-game-iii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
@@ -715,6 +717,7 @@ This is my LeetCode DSA Repo
 | [0695-max-area-of-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [1020-number-of-enclaves](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
@@ -1291,6 +1294,7 @@ This is my LeetCode DSA Repo
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/sk07shubh/LeetCode-DSA/tree/main/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph/) | Medium |
 ## Ordered Set
