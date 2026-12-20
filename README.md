@@ -644,6 +644,7 @@ This is my LeetCode DSA Repo
 | [0695-max-area-of-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0733-flood-fill/) | Easy |
 | [0814-binary-tree-pruning](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0814-binary-tree-pruning/) | Medium |
+| [0841-keys-and-rooms](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [0897-increasing-order-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [0934-shortest-bridge](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0934-shortest-bridge/) | Medium |
 | [0979-distribute-coins-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
@@ -684,6 +685,7 @@ This is my LeetCode DSA Repo
 | [0637-average-of-levels-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0695-max-area-of-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0733-flood-fill/) | Easy |
+| [0841-keys-and-rooms](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [0934-shortest-bridge](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0934-shortest-bridge/) | Medium |
 | [0993-cousins-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [0994-rotting-oranges](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0994-rotting-oranges/) | Medium |
@@ -1281,6 +1283,7 @@ This is my LeetCode DSA Repo
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0841-keys-and-rooms](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
