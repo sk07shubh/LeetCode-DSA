@@ -636,6 +636,7 @@ This is my LeetCode DSA Repo
 | [0463-island-perimeter](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0463-island-perimeter/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0563-binary-tree-tilt](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0617-merge-two-binary-trees/) | Easy |
@@ -681,6 +682,7 @@ This is my LeetCode DSA Repo
 | [0463-island-perimeter](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0463-island-perimeter/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0542-01-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0542-01-matrix/) | Medium |
+| [0547-number-of-provinces](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0617-merge-two-binary-trees](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0695-max-area-of-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
@@ -707,6 +709,7 @@ This is my LeetCode DSA Repo
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
+| [0547-number-of-provinces](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0695-max-area-of-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [1020-number-of-enclaves](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -1283,6 +1286,7 @@ This is my LeetCode DSA Repo
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0547-number-of-provinces](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Ordered Set
