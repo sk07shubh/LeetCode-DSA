@@ -666,6 +666,7 @@ This is my LeetCode DSA Repo
 | [1254-number-of-closed-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1306-jump-game-iii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
+| [1376-time-needed-to-inform-all-employees](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1376-time-needed-to-inform-all-employees/) | Medium |
 | [1382-balance-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -713,6 +714,7 @@ This is my LeetCode DSA Repo
 | [1254-number-of-closed-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1306-jump-game-iii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
+| [1376-time-needed-to-inform-all-employees](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1376-time-needed-to-inform-all-employees/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
@@ -1219,6 +1221,7 @@ This is my LeetCode DSA Repo
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1110-delete-nodes-and-return-forest](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1110-delete-nodes-and-return-forest/) | Medium |
+| [1376-time-needed-to-inform-all-employees](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1376-time-needed-to-inform-all-employees/) | Medium |
 | [1382-balance-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Binary Tree
