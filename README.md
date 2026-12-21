@@ -644,6 +644,7 @@ This is my LeetCode DSA Repo
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0617-merge-two-binary-trees/) | Easy |
@@ -696,6 +697,7 @@ This is my LeetCode DSA Repo
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0542-01-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0542-01-matrix/) | Medium |
 | [0547-number-of-provinces](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0695-max-area-of-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
@@ -1200,6 +1202,7 @@ This is my LeetCode DSA Repo
 | [0257-binary-tree-paths](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0257-binary-tree-paths/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0543-diameter-of-binary-tree) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0617-merge-two-binary-trees/) | Easy |
