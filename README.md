@@ -654,6 +654,7 @@ This is my LeetCode DSA Repo
 | [0669-trim-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0669-trim-a-binary-search-tree/) | Medium |
 | [0695-max-area-of-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0733-flood-fill/) | Easy |
+| [0802-find-eventual-safe-states](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0814-binary-tree-pruning](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0814-binary-tree-pruning/) | Medium |
 | [0841-keys-and-rooms](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [0897-increasing-order-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0897-increasing-order-search-tree/) | Easy |
@@ -708,6 +709,7 @@ This is my LeetCode DSA Repo
 | [0637-average-of-levels-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0695-max-area-of-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0733-flood-fill/) | Easy |
+| [0802-find-eventual-safe-states](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [0934-shortest-bridge](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0934-shortest-bridge/) | Medium |
 | [0993-cousins-in-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0993-cousins-in-binary-tree/) | Easy |
@@ -1325,6 +1327,7 @@ This is my LeetCode DSA Repo
 | [0133-clone-graph](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0133-clone-graph/) | Medium |
 | [0207-course-schedule](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
@@ -1345,10 +1348,19 @@ This is my LeetCode DSA Repo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0207-course-schedule/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/sk07shubh/LeetCode-DSA/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0207-course-schedule/) | Medium |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/sk07shubh/LeetCode-DSA/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
+## Kosaraju's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0802-find-eventual-safe-states/) | Medium |
+## Tarjan's SCC Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0802-find-eventual-safe-states/) | Medium |
 <!---LeetCode Topics End-->
