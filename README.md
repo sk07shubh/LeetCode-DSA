@@ -133,6 +133,7 @@ This is my LeetCode DSA Repo
 | [1260-shift-2d-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1260-shift-2d-grid/) | Easy |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1306-jump-game-iii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
+| [1345-jump-game-iv](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1345-jump-game-iv/) | Hard |
 | [1352-product-of-the-last-k-numbers](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -489,6 +490,7 @@ This is my LeetCode DSA Repo
 | [1177-can-make-palindrome-from-substring](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1177-can-make-palindrome-from-substring/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+| [1345-jump-game-iv](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1345-jump-game-iv/) | Hard |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1370-increasing-decreasing-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1370-increasing-decreasing-string/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
@@ -746,6 +748,7 @@ This is my LeetCode DSA Repo
 | [1254-number-of-closed-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1306-jump-game-iii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
+| [1345-jump-game-iv](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1345-jump-game-iv/) | Hard |
 | [1376-time-needed-to-inform-all-employees](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1376-time-needed-to-inform-all-employees/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
