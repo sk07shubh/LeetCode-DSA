@@ -88,6 +88,7 @@ This is my LeetCode DSA Repo
 | [0739-daily-temperatures](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0739-daily-temperatures/) | Medium |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0752-open-the-lock](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0752-open-the-lock/) | Medium |
+| [0773-sliding-puzzle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0773-sliding-puzzle/) | Hard |
 | [0827-making-a-large-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0827-making-a-large-island/) | Hard |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
@@ -533,6 +534,7 @@ This is my LeetCode DSA Repo
 | [0410-split-array-largest-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0542-01-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0542-01-matrix/) | Medium |
 | [0647-palindromic-substrings](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0647-palindromic-substrings/) | Medium |
+| [0773-sliding-puzzle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0773-sliding-puzzle/) | Hard |
 | [0788-rotated-digits](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0788-rotated-digits/) | Medium |
 | [1162-as-far-from-land-as-possible](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1162-as-far-from-land-as-possible) |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1320-minimum-distance-to-type-a-word-using-two-fingers/) | Hard |
@@ -725,6 +727,7 @@ This is my LeetCode DSA Repo
 | [0695-max-area-of-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0733-flood-fill/) | Easy |
 | [0752-open-the-lock](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0752-open-the-lock/) | Medium |
+| [0773-sliding-puzzle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0773-sliding-puzzle/) | Hard |
 | [0785-is-graph-bipartite](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0802-find-eventual-safe-states/) | Medium |
@@ -795,6 +798,7 @@ This is my LeetCode DSA Repo
 | [0542-01-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0542-01-matrix/) | Medium |
 | [0695-max-area-of-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0733-flood-fill/) | Easy |
+| [0773-sliding-puzzle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0773-sliding-puzzle/) | Hard |
 | [0827-making-a-large-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0827-making-a-large-island/) | Hard |
 | [0934-shortest-bridge](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0934-shortest-bridge/) | Medium |
 | [0994-rotting-oranges](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0994-rotting-oranges/) | Medium |
@@ -1110,6 +1114,7 @@ This is my LeetCode DSA Repo
 | [0078-subsets](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0078-subsets/) | Medium |
 | [0113-path-sum-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0113-path-sum-ii/) | Medium |
 | [0257-binary-tree-paths](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0257-binary-tree-paths/) | Easy |
+| [0773-sliding-puzzle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0773-sliding-puzzle/) | Hard |
 | [0797-all-paths-from-source-to-target](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 ## Interactive
 | Problem Name | Difficulty |
@@ -1428,4 +1433,17 @@ This is my LeetCode DSA Repo
 | [0127-word-ladder](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0127-word-ladder/) | Hard |
 | [0433-minimum-genetic-mutation](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0752-open-the-lock](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0752-open-the-lock/) | Medium |
+| [0773-sliding-puzzle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0773-sliding-puzzle/) | Hard |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0773-sliding-puzzle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0773-sliding-puzzle/) | Hard |
+## Heuristic Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0773-sliding-puzzle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0773-sliding-puzzle/) | Hard |
+## A* Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0773-sliding-puzzle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0773-sliding-puzzle/) | Hard |
 <!---LeetCode Topics End-->
