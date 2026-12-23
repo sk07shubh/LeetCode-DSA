@@ -440,6 +440,7 @@ This is my LeetCode DSA Repo
 | [0076-minimum-window-substring](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0076-minimum-window-substring/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
+| [0127-word-ladder](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0127-word-ladder/) | Hard |
 | [0133-clone-graph](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0133-clone-graph/) | Medium |
 | [0138-copy-list-with-random-pointer](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0141-linked-list-cycle/) | Easy |
@@ -702,6 +703,7 @@ This is my LeetCode DSA Repo
 | [0111-minimum-depth-of-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
+| [0127-word-ladder](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0127-word-ladder/) | Hard |
 | [0130-surrounded-regions](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0130-surrounded-regions/) | Medium |
 | [0133-clone-graph](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0133-clone-graph/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0199-binary-tree-right-side-view/) | Medium |
@@ -875,6 +877,7 @@ This is my LeetCode DSA Repo
 | [0071-simplify-path](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0071-simplify-path/) | Medium |
 | [0076-minimum-window-substring](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0076-minimum-window-substring/) | Hard |
 | [0125-valid-palindrome](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0125-valid-palindrome/) | Easy |
+| [0127-word-ladder](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0127-word-ladder/) | Hard |
 | [0151-reverse-words-in-a-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0205-isomorphic-strings](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0205-isomorphic-strings/) | Easy |
 | [0224-basic-calculator](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0224-basic-calculator/) | Hard |
@@ -1417,6 +1420,7 @@ This is my LeetCode DSA Repo
 ## Bidirectional Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0127-word-ladder](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0127-word-ladder/) | Hard |
 | [0433-minimum-genetic-mutation](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0752-open-the-lock](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0752-open-the-lock/) | Medium |
 <!---LeetCode Topics End-->
