@@ -88,6 +88,7 @@ This is my LeetCode DSA Repo
 | [0739-daily-temperatures](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0739-daily-temperatures/) | Medium |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0752-open-the-lock](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0752-open-the-lock/) | Medium |
+| [0827-making-a-large-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0827-making-a-large-island/) | Hard |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0874-walking-robot-simulation](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0874-walking-robot-simulation/) | Medium |
@@ -664,6 +665,7 @@ This is my LeetCode DSA Repo
 | [0797-all-paths-from-source-to-target](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0814-binary-tree-pruning](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0814-binary-tree-pruning/) | Medium |
+| [0827-making-a-large-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0827-making-a-large-island/) | Hard |
 | [0841-keys-and-rooms](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [0886-possible-bipartition](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0886-possible-bipartition/) | Medium |
 | [0897-increasing-order-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0897-increasing-order-search-tree/) | Easy |
@@ -726,6 +728,7 @@ This is my LeetCode DSA Repo
 | [0785-is-graph-bipartite](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0802-find-eventual-safe-states/) | Medium |
+| [0827-making-a-large-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0827-making-a-large-island/) | Hard |
 | [0841-keys-and-rooms](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [0886-possible-bipartition](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0886-possible-bipartition/) | Medium |
 | [0934-shortest-bridge](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0934-shortest-bridge/) | Medium |
@@ -762,6 +765,7 @@ This is my LeetCode DSA Repo
 | [0547-number-of-provinces](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0695-max-area-of-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0827-making-a-large-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0827-making-a-large-island/) | Hard |
 | [0886-possible-bipartition](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0886-possible-bipartition/) | Medium |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [1020-number-of-enclaves](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
@@ -791,6 +795,7 @@ This is my LeetCode DSA Repo
 | [0542-01-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0542-01-matrix/) | Medium |
 | [0695-max-area-of-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0733-flood-fill/) | Easy |
+| [0827-making-a-large-island](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0827-making-a-large-island/) | Hard |
 | [0934-shortest-bridge](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0934-shortest-bridge/) | Medium |
 | [0994-rotting-oranges](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
