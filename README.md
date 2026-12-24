@@ -534,6 +534,7 @@ This is my LeetCode DSA Repo
 | [0392-is-subsequence](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0392-is-subsequence/) | Easy |
 | [0396-rotate-function](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0396-rotate-function/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0410-split-array-largest-sum/) | Hard |
+| [0509-fibonacci-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0542-01-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0542-01-matrix/) | Medium |
 | [0647-palindromic-substrings](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0647-palindromic-substrings/) | Medium |
 | [0773-sliding-puzzle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0773-sliding-puzzle/) | Hard |
@@ -564,6 +565,7 @@ This is my LeetCode DSA Repo
 | [0396-rotate-function](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0396-rotate-function/) | Medium |
 | [0398-random-pick-index](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0398-random-pick-index/) | Medium |
 | [0441-arranging-coins](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0441-arranging-coins/) | Easy |
+| [0509-fibonacci-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -1111,6 +1113,7 @@ This is my LeetCode DSA Repo
 | [0224-basic-calculator](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0224-basic-calculator/) | Hard |
 | [0234-palindrome-linked-list](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0394-decode-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0394-decode-string/) | Medium |
+| [0509-fibonacci-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0509-fibonacci-number/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1440,6 +1443,7 @@ This is my LeetCode DSA Repo
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0509-fibonacci-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0773-sliding-puzzle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0773-sliding-puzzle/) | Hard |
 ## Heuristic Search
 | Problem Name | Difficulty |
