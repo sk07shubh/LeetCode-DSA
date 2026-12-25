@@ -51,6 +51,7 @@ This is my LeetCode DSA Repo
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0198-house-robber](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
+| [0213-house-robber-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0213-house-robber-ii/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0219-contains-duplicate-ii/) | Easy |
@@ -541,6 +542,7 @@ This is my LeetCode DSA Repo
 | [0118-pascals-triangle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0198-house-robber](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0198-house-robber/) | Medium |
+| [0213-house-robber-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0213-house-robber-ii/) | Medium |
 | [0221-maximal-square](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0221-maximal-square/) | Medium |
 | [0264-ugly-number-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0264-ugly-number-ii/) | Medium |
 | [0338-counting-bits](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0338-counting-bits/) | Easy |
