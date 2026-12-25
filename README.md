@@ -556,6 +556,7 @@ This is my LeetCode DSA Repo
 | [0213-house-robber-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0213-house-robber-ii/) | Medium |
 | [0221-maximal-square](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0221-maximal-square/) | Medium |
 | [0264-ugly-number-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0264-ugly-number-ii/) | Medium |
+| [0279-perfect-squares](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0279-perfect-squares/) | Medium |
 | [0338-counting-bits](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0338-counting-bits/) | Easy |
 | [0392-is-subsequence](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0392-is-subsequence/) | Easy |
 | [0396-rotate-function](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0396-rotate-function/) | Medium |
@@ -593,6 +594,7 @@ This is my LeetCode DSA Repo
 | [0227-basic-calculator-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0263-ugly-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0263-ugly-number/) | Easy |
 | [0264-ugly-number-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0264-ugly-number-ii/) | Medium |
+| [0279-perfect-squares](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0279-perfect-squares/) | Medium |
 | [0396-rotate-function](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0396-rotate-function/) | Medium |
 | [0398-random-pick-index](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0398-random-pick-index/) | Medium |
 | [0441-arranging-coins](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0441-arranging-coins/) | Easy |
@@ -749,6 +751,7 @@ This is my LeetCode DSA Repo
 | [0200-number-of-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0226-invert-binary-tree/) | Easy |
+| [0279-perfect-squares](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0279-perfect-squares/) | Medium |
 | [0399-evaluate-division](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0399-evaluate-division/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0433-minimum-genetic-mutation](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0433-minimum-genetic-mutation/) | Medium |
@@ -1502,4 +1505,12 @@ This is my LeetCode DSA Repo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0139-word-break/) | Medium |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0279-perfect-squares](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0279-perfect-squares/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0279-perfect-squares](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0279-perfect-squares/) | Medium |
 <!---LeetCode Topics End-->
