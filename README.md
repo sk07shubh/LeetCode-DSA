@@ -46,6 +46,7 @@ This is my LeetCode DSA Repo
 | [0130-surrounded-regions](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0130-surrounded-regions/) | Medium |
 | [0136-single-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0136-single-number/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0152-maximum-product-subarray](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0162-find-peak-element](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0162-find-peak-element/) | Medium |
@@ -546,6 +547,7 @@ This is my LeetCode DSA Repo
 | [0085-maximal-rectangle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
 | [0118-pascals-triangle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0152-maximum-product-subarray](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0213-house-robber-ii/) | Medium |
 | [0221-maximal-square](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0221-maximal-square/) | Medium |
