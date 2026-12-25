@@ -91,6 +91,7 @@ This is my LeetCode DSA Repo
 | [0704-binary-search](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0733-flood-fill/) | Easy |
 | [0739-daily-temperatures](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0739-daily-temperatures/) | Medium |
+| [0740-delete-and-earn](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0740-delete-and-earn/) | Medium |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0752-open-the-lock](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0752-open-the-lock/) | Medium |
@@ -478,6 +479,7 @@ This is my LeetCode DSA Repo
 | [0560-subarray-sum-equals-k](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0567-permutation-in-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0567-permutation-in-string/) | Medium |
 | [0697-degree-of-an-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0697-degree-of-an-array/) | Easy |
+| [0740-delete-and-earn](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0740-delete-and-earn/) | Medium |
 | [0752-open-the-lock](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0752-open-the-lock/) | Medium |
 | [0763-partition-labels](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0763-partition-labels/) | Medium |
 | [0771-jewels-and-stones](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0771-jewels-and-stones/) | Easy |
@@ -552,6 +554,7 @@ This is my LeetCode DSA Repo
 | [0509-fibonacci-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0542-01-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0542-01-matrix/) | Medium |
 | [0647-palindromic-substrings](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0647-palindromic-substrings/) | Medium |
+| [0740-delete-and-earn](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0773-sliding-puzzle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0773-sliding-puzzle/) | Hard |
 | [0788-rotated-digits](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0788-rotated-digits/) | Medium |
