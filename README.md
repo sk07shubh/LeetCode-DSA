@@ -45,6 +45,7 @@ This is my LeetCode DSA Repo
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0130-surrounded-regions](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0130-surrounded-regions/) | Medium |
 | [0136-single-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0136-single-number/) | Easy |
+| [0139-word-break](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0139-word-break/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -457,6 +458,7 @@ This is my LeetCode DSA Repo
 | [0127-word-ladder](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0127-word-ladder/) | Hard |
 | [0133-clone-graph](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0133-clone-graph/) | Medium |
 | [0138-copy-list-with-random-pointer](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0138-copy-list-with-random-pointer/) | Medium |
+| [0139-word-break](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0139-word-break/) | Medium |
 | [0141-linked-list-cycle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0146-lru-cache](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0146-lru-cache/) | Medium |
@@ -548,6 +550,7 @@ This is my LeetCode DSA Repo
 | [0091-decode-ways](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0091-decode-ways/) | Medium |
 | [0118-pascals-triangle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0139-word-break](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0139-word-break/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0213-house-robber-ii/) | Medium |
@@ -925,6 +928,7 @@ This is my LeetCode DSA Repo
 | [0091-decode-ways](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0091-decode-ways/) | Medium |
 | [0125-valid-palindrome](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0125-valid-palindrome/) | Easy |
 | [0127-word-ladder](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0127-word-ladder/) | Hard |
+| [0139-word-break](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0139-word-break/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0205-isomorphic-strings](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0205-isomorphic-strings/) | Easy |
 | [0224-basic-calculator](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0224-basic-calculator/) | Hard |
@@ -1022,6 +1026,7 @@ This is my LeetCode DSA Repo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0014-longest-common-prefix/) | Easy |
+| [0139-word-break](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0139-word-break/) | Medium |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/3043-find-the-length-of-the-longest-common-prefix/) | Medium |
 | [3093-longest-common-suffix-queries](https://github.com/sk07shubh/LeetCode-DSA/tree/main/3093-longest-common-suffix-queries/) | Hard |
 ## Queue
@@ -1478,6 +1483,7 @@ This is my LeetCode DSA Repo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0070-climbing-stairs/) | Easy |
+| [0139-word-break](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0139-word-break/) | Medium |
 | [0509-fibonacci-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0773-sliding-puzzle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0773-sliding-puzzle/) | Hard |
 ## Heuristic Search
@@ -1492,4 +1498,8 @@ This is my LeetCode DSA Repo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0062-unique-paths/) | Medium |
+## Brute-Force Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0139-word-break](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0139-word-break/) | Medium |
 <!---LeetCode Topics End-->
