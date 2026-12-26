@@ -73,6 +73,7 @@ This is my LeetCode DSA Repo
 | [0396-rotate-function](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0396-rotate-function/) | Medium |
 | [0399-evaluate-division](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0399-evaluate-division/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0410-split-array-largest-sum/) | Hard |
+| [0416-partition-equal-subset-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0463-island-perimeter](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0463-island-perimeter/) | Easy |
@@ -566,6 +567,7 @@ This is my LeetCode DSA Repo
 | [0392-is-subsequence](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0392-is-subsequence/) | Easy |
 | [0396-rotate-function](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0396-rotate-function/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0410-split-array-largest-sum/) | Hard |
+| [0416-partition-equal-subset-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0509-fibonacci-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0518-coin-change-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0518-coin-change-ii/) | Medium |
 | [0542-01-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0542-01-matrix/) | Medium |
@@ -1517,6 +1519,7 @@ This is my LeetCode DSA Repo
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0322-coin-change/) | Medium |
+| [0416-partition-equal-subset-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0518-coin-change-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0518-coin-change-ii/) | Medium |
 ## Complete Knapsack
 | Problem Name | Difficulty |
@@ -1524,4 +1527,8 @@ This is my LeetCode DSA Repo
 | [0279-perfect-squares](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0322-coin-change/) | Medium |
 | [0518-coin-change-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0518-coin-change-ii/) | Medium |
+## 0-1 Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0416-partition-equal-subset-sum/) | Medium |
 <!---LeetCode Topics End-->
