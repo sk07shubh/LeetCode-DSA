@@ -78,6 +78,7 @@ This is my LeetCode DSA Repo
 | [0485-max-consecutive-ones](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0498-diagonal-traverse](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
 | [0503-next-greater-element-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0503-next-greater-element-ii/) | Medium |
+| [0518-coin-change-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0518-coin-change-ii/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0525-contiguous-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0525-contiguous-array/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0528-random-pick-with-weight/) | Medium |
@@ -564,6 +565,7 @@ This is my LeetCode DSA Repo
 | [0396-rotate-function](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0396-rotate-function/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0509-fibonacci-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0509-fibonacci-number/) | Easy |
+| [0518-coin-change-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0518-coin-change-ii/) | Medium |
 | [0542-01-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0542-01-matrix/) | Medium |
 | [0647-palindromic-substrings](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0647-palindromic-substrings/) | Medium |
 | [0740-delete-and-earn](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0740-delete-and-earn/) | Medium |
@@ -1513,9 +1515,11 @@ This is my LeetCode DSA Repo
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0322-coin-change/) | Medium |
+| [0518-coin-change-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0518-coin-change-ii/) | Medium |
 ## Complete Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0322-coin-change/) | Medium |
+| [0518-coin-change-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0518-coin-change-ii/) | Medium |
 <!---LeetCode Topics End-->
