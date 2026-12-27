@@ -67,6 +67,7 @@ This is my LeetCode DSA Repo
 | [0300-longest-increasing-subsequence](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
+| [0312-burst-balloons](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0312-burst-balloons/) | Hard |
 | [0322-coin-change](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0322-coin-change/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
@@ -569,6 +570,7 @@ This is my LeetCode DSA Repo
 | [0279-perfect-squares](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0279-perfect-squares/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
+| [0312-burst-balloons](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0312-burst-balloons/) | Hard |
 | [0322-coin-change](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0322-coin-change/) | Medium |
 | [0337-house-robber-iii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0337-house-robber-iii/) | Medium |
 | [0338-counting-bits](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0338-counting-bits/) | Easy |
