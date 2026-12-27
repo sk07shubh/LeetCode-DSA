@@ -552,6 +552,7 @@ This is my LeetCode DSA Repo
 | [0063-unique-paths-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0064-minimum-path-sum/) | Medium |
 | [0070-climbing-stairs](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0070-climbing-stairs/) | Easy |
+| [0072-edit-distance](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0072-edit-distance/) | Medium |
 | [0085-maximal-rectangle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
 | [0091-decode-ways](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0091-decode-ways/) | Medium |
 | [0118-pascals-triangle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
@@ -940,6 +941,7 @@ This is my LeetCode DSA Repo
 | [0058-length-of-last-word](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0058-length-of-last-word/) | Easy |
 | [0067-add-binary](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0067-add-binary/) | Easy |
 | [0071-simplify-path](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0071-simplify-path/) | Medium |
+| [0072-edit-distance](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0076-minimum-window-substring/) | Hard |
 | [0091-decode-ways](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0091-decode-ways/) | Medium |
 | [0125-valid-palindrome](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0125-valid-palindrome/) | Easy |
