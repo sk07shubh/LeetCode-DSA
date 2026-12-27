@@ -8,9 +8,7 @@ class Solution {
                 int j = i + len - 1;
                 dp[i][j] = Integer.MAX_VALUE;
                 for(int k = i + 1; k < j; k++){
-                    int score = dp[i][k] + dp[k][j] +
-                                values[i] * values[k] * values[j];
-
+                    int score = dp[i][k] + dp[k][j] +values[i] * values[k] * values[j];
                     dp[i][j] = Math.min(dp[i][j], score);
                 }
             }
