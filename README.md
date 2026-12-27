@@ -137,6 +137,7 @@ This is my LeetCode DSA Repo
 | [1020-number-of-enclaves](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1030-matrix-cells-in-distance-order](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
 | [1034-coloring-a-border](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1034-coloring-a-border/) | Medium |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1095-find-in-mountain-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1095-find-in-mountain-array/) | Hard |
@@ -588,6 +589,7 @@ This is my LeetCode DSA Repo
 | [0773-sliding-puzzle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0773-sliding-puzzle/) | Hard |
 | [0788-rotated-digits](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0788-rotated-digits/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0931-minimum-falling-path-sum/) | Medium |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1162-as-far-from-land-as-possible](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1162-as-far-from-land-as-possible) |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1320-minimum-distance-to-type-a-word-using-two-fingers/) | Hard |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
@@ -1558,4 +1560,12 @@ This is my LeetCode DSA Repo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0583-delete-operation-for-two-strings/) | Medium |
+## Triangulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
+## Polygons
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
 <!---LeetCode Topics End-->
