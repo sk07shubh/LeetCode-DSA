@@ -595,6 +595,7 @@ This is my LeetCode DSA Repo
 | [0931-minimum-falling-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1162-as-far-from-land-as-possible](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1162-as-far-from-land-as-possible) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1320-minimum-distance-to-type-a-word-using-two-fingers/) | Hard |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
@@ -1005,6 +1006,7 @@ This is my LeetCode DSA Repo
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1208-get-equal-substrings-within-budget](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
 | [1234-replace-the-substring-for-balanced-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1234-replace-the-substring-for-balanced-string/) | Medium |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1320-minimum-distance-to-type-a-word-using-two-fingers/) | Hard |
 | [1370-increasing-decreasing-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1370-increasing-decreasing-string/) | Easy |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
