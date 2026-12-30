@@ -572,6 +572,7 @@ This is my LeetCode DSA Repo
 | [0091-decode-ways](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0091-decode-ways/) | Medium |
 | [0118-pascals-triangle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0124-binary-tree-maximum-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0132-palindrome-partitioning-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0139-word-break](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0139-word-break/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0152-maximum-product-subarray/) | Medium |
@@ -714,6 +715,7 @@ This is my LeetCode DSA Repo
 | [0113-path-sum-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0113-path-sum-ii/) | Medium |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0129-sum-root-to-leaf-numbers](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0130-surrounded-regions](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0130-surrounded-regions/) | Medium |
 | [0133-clone-graph](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0133-clone-graph/) | Medium |
@@ -1339,6 +1341,7 @@ This is my LeetCode DSA Repo
 | [0113-path-sum-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0113-path-sum-ii/) | Medium |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0129-sum-root-to-leaf-numbers](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
@@ -1391,6 +1394,7 @@ This is my LeetCode DSA Repo
 | [0113-path-sum-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0113-path-sum-ii/) | Medium |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0129-sum-root-to-leaf-numbers](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
@@ -1428,6 +1432,7 @@ This is my LeetCode DSA Repo
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0337-house-robber-iii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0337-house-robber-iii/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0563-binary-tree-tilt/) | Easy |
