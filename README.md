@@ -149,6 +149,7 @@ This is my LeetCode DSA Repo
 | [1177-can-make-palindrome-from-substring](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1177-can-make-palindrome-from-substring/) | Medium |
 | [1200-minimum-absolute-difference](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1207-unique-number-of-occurrences/) | Easy |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1248-count-number-of-nice-subarrays](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1260-shift-2d-grid](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1260-shift-2d-grid/) | Easy |
@@ -279,6 +280,7 @@ This is my LeetCode DSA Repo
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1095-find-in-mountain-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1095-find-in-mountain-array/) | Hard |
 | [1208-get-equal-substrings-within-budget](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -402,6 +404,7 @@ This is my LeetCode DSA Repo
 | [0977-squares-of-a-sorted-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1030-matrix-cells-in-distance-order](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1200-minimum-absolute-difference/) | Easy |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
@@ -601,6 +604,7 @@ This is my LeetCode DSA Repo
 | [0931-minimum-falling-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1162-as-far-from-land-as-possible](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1162-as-far-from-land-as-possible) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1320-minimum-distance-to-type-a-word-using-two-fingers/) | Hard |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
