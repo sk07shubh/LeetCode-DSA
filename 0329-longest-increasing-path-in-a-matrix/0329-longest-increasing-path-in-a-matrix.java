@@ -36,10 +36,7 @@ class Solution {
             if(ni >= 0 && nj >=0 && ni < m && nj < n &&
                matrix[ni][nj] >matrix[i][j]){
 
-                dp[i][j] = Math.max(
-                    dp[i][j],
-                    1 + dfs(matrix, ni, nj)
-                );
+                dp[i][j] = Math.max(dp[i][j],1 + dfs(matrix, ni, nj));
             }
         }
         return dp[i][j];
