@@ -147,6 +147,7 @@ This is my LeetCode DSA Repo
 | [1091-shortest-path-in-binary-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1095-find-in-mountain-array](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1095-find-in-mountain-array/) | Hard |
 | [1110-delete-nodes-and-return-forest](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1110-delete-nodes-and-return-forest/) | Medium |
+| [1125-smallest-sufficient-team](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1125-smallest-sufficient-team) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1162-as-far-from-land-as-possible](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1162-as-far-from-land-as-possible) |
 | [1177-can-make-palindrome-from-substring](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1177-can-make-palindrome-from-substring/) | Medium |
@@ -610,6 +611,7 @@ This is my LeetCode DSA Repo
 | [0788-rotated-digits](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0788-rotated-digits/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
+| [1125-smallest-sufficient-team](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1125-smallest-sufficient-team) |
 | [1162-as-far-from-land-as-possible](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1162-as-far-from-land-as-possible) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
@@ -1134,6 +1136,7 @@ This is my LeetCode DSA Repo
 | [0136-single-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0136-single-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0338-counting-bits](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0338-counting-bits/) | Easy |
+| [1125-smallest-sufficient-team](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1125-smallest-sufficient-team) |
 | [1177-can-make-palindrome-from-substring](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1177-can-make-palindrome-from-substring/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/sk07shubh/LeetCode-DSA/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 ## Stack
@@ -1608,4 +1611,8 @@ This is my LeetCode DSA Repo
 |  |
 | ------- |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/sk07shubh/LeetCode-DSA/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
+## Bitmask
+|  |
+| ------- |
+| [1125-smallest-sufficient-team](https://github.com/sk07shubh/LeetCode-DSA/tree/master/1125-smallest-sufficient-team) |
 <!---LeetCode Topics End-->
