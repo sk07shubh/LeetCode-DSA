@@ -71,6 +71,7 @@ This is my LeetCode DSA Repo
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0312-burst-balloons](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0312-burst-balloons/) | Hard |
 | [0322-coin-change](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0322-coin-change/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0349-intersection-of-two-arrays](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0354-russian-doll-envelopes](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0354-russian-doll-envelopes/) | Hard |
@@ -587,6 +588,7 @@ This is my LeetCode DSA Repo
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0312-burst-balloons](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0312-burst-balloons/) | Hard |
 | [0322-coin-change](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0322-coin-change/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0337-house-robber-iii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0337-house-robber-iii/) | Medium |
 | [0338-counting-bits](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0338-counting-bits/) | Easy |
 | [0354-russian-doll-envelopes](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0354-russian-doll-envelopes/) | Hard |
@@ -729,6 +731,7 @@ This is my LeetCode DSA Repo
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0257-binary-tree-paths/) | Easy |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0337-house-robber-iii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0337-house-robber-iii/) | Medium |
 | [0399-evaluate-division](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0399-evaluate-division/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
@@ -797,6 +800,7 @@ This is my LeetCode DSA Repo
 | [0226-invert-binary-tree](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0226-invert-binary-tree/) | Easy |
 | [0279-perfect-squares](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0322-coin-change/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0399-evaluate-division](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0399-evaluate-division/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0433-minimum-genetic-mutation](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0433-minimum-genetic-mutation/) | Medium |
@@ -879,6 +883,7 @@ This is my LeetCode DSA Repo
 | [0200-number-of-islands](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
 | [0221-maximal-square](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0221-maximal-square/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0463-island-perimeter](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0463-island-perimeter/) | Easy |
@@ -1471,6 +1476,7 @@ This is my LeetCode DSA Repo
 | ------- | ------- |
 | [0133-clone-graph](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0133-clone-graph/) | Medium |
 | [0207-course-schedule](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0207-course-schedule/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0399-evaluate-division](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0399-evaluate-division/) | Medium |
 | [0547-number-of-provinces](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0785-is-graph-bipartite/) | Medium |
@@ -1501,12 +1507,14 @@ This is my LeetCode DSA Repo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0207-course-schedule/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0802-find-eventual-safe-states](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/sk07shubh/LeetCode-DSA/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0207-course-schedule/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0797-all-paths-from-source-to-target](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/sk07shubh/LeetCode-DSA/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 ## Kosaraju's Algorithm
@@ -1547,6 +1555,7 @@ This is my LeetCode DSA Repo
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [0139-word-break](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0139-word-break/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0509-fibonacci-number](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0773-sliding-puzzle](https://github.com/sk07shubh/LeetCode-DSA/tree/main/0773-sliding-puzzle/) | Hard |
 ## Heuristic Search
